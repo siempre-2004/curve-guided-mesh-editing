@@ -1,10 +1,14 @@
 # Curve-guided mesh editing
 
-Lift one row of a 17 × 17 grid by 0.30. Can another row rise even higher?
+I asked the second row in from the edge to rise by 0.30. With one smoothing model, the highest displacement showed up two rows farther in.
+
+[![The same orange guide lifts two surfaces. The displacement peak stays on the guide with edge tension and moves past it with Laplacian bending.](comparison.svg)](https://siempre-2004.github.io/projects/mesh-editing.html)
+
+The plots follow the center column of each 17 × 17 grid. The dashed line marks the guide. Follow the green dot to see where the surface moves the most.
 
 [Try it in your browser](https://siempre-2004.github.io/projects/mesh-editing.html) · [Fork the Python editor](https://github.com/siempre-2004/curve-guided-mesh-editing/fork)
 
-Move the guide close to the edge and switch the smoothing model. The two meshes show the original and the edit. The dashed line marks the target. Drag to rotate, open the cross-section for a side view, or download the edited surface as an OBJ.
+In the browser, choose **Try an overshoot** and switch between **Laplacian bending** and **Edge tension**. Pull an orange point to draw your own curve. The Python app below puts the original and edited meshes side by side and lets you inspect a cross-section. Both export OBJ files.
 
 ## Run locally
 
